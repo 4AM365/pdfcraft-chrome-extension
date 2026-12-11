@@ -18,6 +18,10 @@ official web build entirely inside the extension: no server, and your PDFs are n
 
 Works in Chrome 116+ and other Chromium browsers (Edge, Brave, Vivaldi).
 
+**Other PDF extensions win.** If another extension that takes over PDFs is enabled (for example
+the Adobe Acrobat extension, which Acrobat's desktop installer adds to Chrome), it grabs PDFs
+before this one sees them. Turn that extension off on `chrome://extensions`.
+
 ## Features
 
 - **Opens PDFs automatically** when you browse to one. Detection uses the `Content-Type`
