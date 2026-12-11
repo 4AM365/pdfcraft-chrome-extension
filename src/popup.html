@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>PdfCraft</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <header><img src="icons/icon32.png" alt="" width="20" height="20" /> <strong>PdfCraft</strong> <span id="ver"></span></header>
+    <button id="open-blank" class="primary">Open PdfCraft</button>
+    <button id="open-tab">Open this tab's PDF in PdfCraft</button>
+    <label class="toggle"><input type="checkbox" id="auto-open" /> Open PDFs in PdfCraft automatically</label>
+    <p id="file-hint" hidden>
+      To open local PDFs (<code>file://</code>), turn on <em>Allow access to file URLs</em>
+      for this extension. <a href="#" id="ext-page">Open extension settings</a>
+    </p>
+    <footer>Unofficial wrapper of the <a href="https://github.com/storytold/pdfcraft" target="_blank" rel="noopener">PdfCraft</a> web build. Everything runs locally.</footer>
+  </body>
+</html>

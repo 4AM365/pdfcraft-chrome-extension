@@ -1,0 +1,12 @@
+body { width: 280px; margin: 0; padding: 12px; font: 13px system-ui, sans-serif; color: #222; background: #fff; display: flex; flex-direction: column; gap: 8px; }
+@media (prefers-color-scheme: dark) { body { color: #eee; background: #232327; } a { color: #8ab4f8; } }
+header { display: flex; align-items: center; gap: 6px; font-size: 15px; }
+#ver { margin-left: auto; opacity: .6; font-size: 11px; }
+button { font: inherit; padding: 7px 10px; border-radius: 6px; border: 1px solid #c4c4c8; background: transparent; color: inherit; cursor: pointer; text-align: left; }
+button:hover:not(:disabled) { background: rgba(127,127,127,.15); }
+button:disabled { opacity: .45; cursor: default; }
+button.primary { background: #d93f2b; border-color: #d93f2b; color: #fff; }
+button.primary:hover { background: #c13521; }
+.toggle { display: flex; align-items: center; gap: 6px; margin-top: 2px; }
+p { margin: 0; font-size: 12px; opacity: .85; }
+footer { font-size: 11px; opacity: .6; }
